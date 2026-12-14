@@ -2,7 +2,7 @@ from clients.http.client import HTTPClient
 from httpx import Response
 from typing import TypedDict
 
-class CreatUserRequestDict(TypedDict):
+class CreateUserRequestDict(TypedDict):
     email: str
     lastName: str
     firstName: str

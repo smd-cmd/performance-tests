@@ -2,5 +2,5 @@
 /shelf/
 /workspace.xml
 /.venv
-/__pycache__
+__pycache__/
 .idea
