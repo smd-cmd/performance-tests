@@ -1,6 +1,3 @@
-from email import header
-from urllib import response
-
 import httpx
 
 response = httpx.get("https://jsonplaceholder.typicode.com/todos/1")

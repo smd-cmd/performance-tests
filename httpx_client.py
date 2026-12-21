@@ -16,7 +16,7 @@ from asyncio import timeout
 import httpx
 import time
 
-from httpx_example import headers
+# from httpx_example import headers
 
 client = httpx.Client(base_url="http://localhost:8003",
                       timeout=1000,
