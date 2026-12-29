@@ -14,10 +14,10 @@ print('Create user response:', create_user_response)
 
 # Открытие дебитовый счет
 open_debit_card_account_response = accounts_gateway_client.open_debit_card_account(
-    user_id=create_user_response['user']['id']
+    user_id=create_user_response.user.id
 )
-account_Id = open_debit_card_account_response['account']['id']
-card_Id = open_debit_card_account_response['account']['cards'][0]['id']
+account_Id = open_debit_card_account_response.account.id
+card_Id = open_debit_card_account_response.account.cards[0].id
 print('Open debit card account response:', open_debit_card_account_response)
 
 # Создание операции пополнения счета
